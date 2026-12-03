@@ -16,8 +16,9 @@
 /dev/camera*    0660    media   camera
 /dev/focuser*   0660    media   camera
 /dev/torch*     0660    media   camera
-/dev/video0     0660    media   camera
-/dev/video1     0660    media   camera
+/dev/video*     0660    media   camera
+/dev/v4l-subdev* 0660   media   camera
+/dev/media*     0660    media   camera
 /dev/mipi-cal   0660    media   camera
 /dev/spdif*     0660    system  audio
 /dev/adf*       0660    media   graphics
@@ -443,11 +444,6 @@
 /sys/devices/7000da00.spi/spi_master/spi3/spi3.0 touch/wakeup_enable		0660	system	system
 /sys/devices/7000da00.spi/spi_master/spi3/spi3.0 touch/log			0664    system  system
 /sys/devices/7000da00.spi/spi_master/spi3/spi3.0 touch/version			0664    system  system
-
-#Move usb camera node to camera dir
-subsystem video4linux
-	devname uevent_devname
-	dirname /dev/camera
 
 #Move nvgpu nodes to nvgpu dir
 subsystem nvidia-gpu-v2
