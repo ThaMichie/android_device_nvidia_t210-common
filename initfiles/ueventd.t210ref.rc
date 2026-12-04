@@ -191,6 +191,7 @@
 /sys/bus/iio/devices/iio:device* hwfifo_flush 0660 system system
 /sys/bus/iio/devices/iio:device* hwfifo_enabled 0660 system system
 /sys/bus/iio/devices/iio:device* hwfifo_watermark 0660 system system
+/sys/bus/iio/devices/iio:device* buffer/hwfifo_timeout 0660 system system
 /sys/bus/iio/devices/iio:device* injection_mode 0660 system system
 /sys/bus/iio/devices/iio:device* mount_matrix 0660 system system
 
