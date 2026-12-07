@@ -487,3 +487,8 @@ subsystem nvidia-gpu-v2
 # LEDs
 /sys/class/leds/* brightness 0660 system system
 /sys/class/leds/* trigger 0660 system system
+
+# Panel backlight: the composer (drm_hwcomposer, user system) sets the brightness and
+# switches the backlight off with the screen; the kernel creates both files root 0644
+/sys/class/backlight/* brightness 0664 system system
+/sys/class/backlight/* bl_power 0664 system system
